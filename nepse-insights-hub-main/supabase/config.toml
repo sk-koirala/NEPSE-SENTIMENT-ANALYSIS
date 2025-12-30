@@ -1,0 +1,4 @@
+project_id = "tijiojrjrxskntwnbpae"
+
+[functions.stock-chat]
+verify_jwt = false

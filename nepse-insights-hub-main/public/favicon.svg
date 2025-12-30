@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#1e40af" rx="8"/>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+    <!-- Stock chart line -->
+    <polyline points="12,40 22,25 32,30 42,15 52,22"/>
+  </g>
+  <circle cx="52" cy="22" r="3" fill="#10b981"/>
+  <!-- Text -->
+  <text x="32" y="50" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">NEPSE</text>
+</svg>
